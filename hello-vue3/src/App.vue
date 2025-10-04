@@ -9,14 +9,19 @@
   <!-- html -->
   <div class="app">
     <h1>你好啊!</h1>
+    <Person />
   </div>
 </template>
 
 <script>
 // JS 或者 TS
+import Person from './components/Person.vue';
+export default {
+  name: 'App', // 组件名
+  components: { Person }, // 注册组件
+};
 </script>
 
-export default { name: "App" } // 组件名
 <style>
 .app {
   background-color: #ddd;
